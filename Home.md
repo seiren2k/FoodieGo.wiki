@@ -42,14 +42,14 @@ Describe the core functionality the system must provide.
 ## 3.2 Non-Functional Requirements
 
 ### Performance Requirements
-Outline the performance criteria for the system.
+
 
 ### Safety Requirements
-Describe safety-related criteria the system must adhere to.
+
 
 ### Security Requirements
-Define security measures to protect the system and its data.
+
 
 ### Quality Requirements
-State the quality standards the system should meet.
+
 
