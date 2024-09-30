@@ -13,11 +13,11 @@
 2.5 Assumptions	14
 3. Requirements	16
 3.1 Functional Requirements	16
-3.2 Non-Functional Requirements	24
-Performance Requirements:	24
-Safety Requirements:	24
-Security Requirements:	24
-Quality Requirements:	24
+3.2 Non-Functional Requirements	19
+Performance Requirements:	19
+Safety Requirements:	19
+Security Requirements:	19
+Quality Requirements:	19
 
 1. Introduction
 
@@ -239,7 +239,6 @@ Given that the admin has a Google account,
 When the admin chooses to log in using Google,
 Then the system should redirect to the Google login page and verify the credentials through the Google API.
 
-
 Title: Order Food
 Priority: Medium
 Estimate: 1 week
@@ -248,7 +247,6 @@ Acceptance Criteria:
 Given that the user is logged in and looking for food to order,
 When the user clicks the search button and enters a food name or category,
 Then the system should display a list of available food items that match the search criteria.
-
 
 Title: Cancel Food
 Priority: Medium
@@ -268,7 +266,6 @@ Given that the admin wants to add a new food item to the menu,
 When the admin clicks the "Add" button and inputs the necessary details for the new food item,
 Then the system should update the food item database and the new item should be visible on the menu for customers.
 
-
 Title: Delete Food Item
 Priority: High
 Estimate: 1 week
@@ -277,7 +274,6 @@ Acceptance Criteria:
 Given that the admin is managing the food menu and wants to remove an unavailable food item,
 When the admin clicks the "Delete" button for the specified item,
 Then the system should remove the food item from the database and it should no longer appear on the customer-facing menu.
-
 
 Title: Check Customer Profile
 Priority: Medium
@@ -296,7 +292,6 @@ Acceptance Criteria:
 Given that the user has a valid payment method linked to their account,
 When the user clicks the payment button,
 Then the system should process the payment and confirm the transaction by showing a payment success message.
-
 
 Title: Log Out
 Priority: High
