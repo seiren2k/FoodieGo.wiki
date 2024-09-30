@@ -1,0 +1,1 @@
+https://github.com/seiren2k/FoodieGo/blob/main/SRS.pdf
