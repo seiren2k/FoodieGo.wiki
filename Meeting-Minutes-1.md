@@ -9,7 +9,7 @@
 
 ## Decisions
 - The programming languages chosen for the project are HTML, CSS, PHP, and MySQL.
-- We have decided not to use any development framework for this project.
+- We have decided to use the Laravel framework for this project.
 
 ## Actions
 - Three members have been assigned to research and define coding standards.
