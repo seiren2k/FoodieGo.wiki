@@ -2,7 +2,7 @@
 
 ## 1. Doxygen
 
-### Usage:
+### Usage
 - Supports various programming languages (e.g., PHP, C++, Python, Java, and more).
 - Widely used to generate documentation directly from annotated source code which can create comprehensive and user-friendly documentation by scanning the comments and structured documentation blocks within the code.
 - Can produce output in several formats like:
@@ -10,13 +10,13 @@
   - **LaTeX**: Produces high-quality print documentation.
   - **PDF**: For portable document sharing.
 
-### Advantages:
+### Advantages
 - Supports multiple programming languages.
 - Generates API documentation from the source code, along with detailed descriptions, cross-referencing and structured outputs.
 - Can be integrated with version control system like Git which makes easier to track to changes in the documentation along with the codebase.
 - A good choice for handling complex or large projects.
 
-### Disadvantages:
+### Disadvantages
 - Setting up Doxygen can be challenging for beginners especially when it comes to configuration of the tool. The initial setup often requires a good understanding of the tool which might be time consuming.
 - The documentation output might not be visually pleasing which will require additional customization through CSS or templates to make the documentation look more modern and user-friendly.
 
@@ -24,7 +24,7 @@
 
 ## 2. Sphinx
 
-### Usage:
+### Usage
 - Originally designed for python documentation, it supports various programming languages.
 - Uses reStructuredText and markup language for writing documentation personally which allows Sphinx to generate well-structured, navigable documentation from text files.
 - Can produce output in several formats like:
@@ -32,14 +32,14 @@
   - **LaTeX**: Produces high-quality print documentation.
   - **PDF**: For portable document sharing.
 
-### Advantages:
+### Advantages
 - Particularly optimized for Python additionally it also supports other various programming languages.
 - Generates API documentation from the source code by extracting docstrings and comments which provides detailed descriptions, seamless cross-referencing, and well-structured outputs.
 - Provides a wide array of themes, styles and extensions which allows custom designation and functionality in the documentation. This makes a great choice for projects requiring highly branded or polished documentation.
 - Can be integrated with version control system like Git which makes easier to track to changes in the documentation along with the codebase.
 - A good choice for handling complex or large projects.
 
-### Disadvantages:
+### Disadvantages
 - Learning reStructuredText can be challenging for new users who are unfamiliar with markup languages as the syntax of it may seem tricky and require time to master for effective documentation management.
 - Since, Sphinx was originally designed for python documentation and although it has extended support for other programming languages, it may not be as robust. 
 - While Sphinx offers extensive customization through themes and extensions, managing these can become inconvenient. Users may need to explore and install various extensions to meet their specific documentation needs which can be time consuming and might lead to inconsistencies if not properly managed.
