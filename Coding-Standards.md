@@ -1,4 +1,4 @@
-# Coding Standards for Our PHP Project
+# Coding Standards
 
 ## 1. PSR (PHP Standard Recommendations)
 
