@@ -17,5 +17,5 @@
 
 | **Actions**        | **Allocated Team Members** | **Deadlines**  |
 |--------------------|----------------------------|----------------|
-| Action-1           | TS, MH, AA                  | 08/10/2024     |
-| Action-2           | PC, FR                      | 08/10/2024     |
+| Action-1           | TS, MH, AA                  | 08-10-2024     |
+| Action-2           | PC, FR                      | 08-10-2024     |
