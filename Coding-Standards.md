@@ -41,6 +41,34 @@ Clear, descriptive naming conventions make code easier to read and maintain.
   }
 
 - **File**:
-  - `add-admin.php` 
-  - `delete-category.php` 
+  - `add-admin.php`
+  - `delete-category.php`
   - `manage-orders.php`
+
+## 3. Basic Formatting
+
+Consistent formatting makes the code easy to read and reduces errors.
+
+### Guidelines
+- **Indentation**: Use 4 spaces per level. Avoid tabs to maintain consistency.
+- **Spacing**: Add spaces around operators (=, +, ==) to improve readability.
+- **Braces**: Place opening braces { on the same line as the statement.
+
+### Examples
+- **Indentation**:
+  ```php
+  if ($is_active) {
+      echo "User is active";
+  }
+
+- **Spacing**:
+  ```php
+  $a = 5;
+  $b = 10;
+  $sum = $a + $b;
+
+- **Braces**:
+  ```php
+  function add_numbers($num1, $num2) {
+      return $num1 + $num2;
+  }
