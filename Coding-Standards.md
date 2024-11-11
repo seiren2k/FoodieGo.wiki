@@ -32,8 +32,8 @@ Clear, descriptive naming conventions make code easier to read and maintain.
 
 * **Variable**:
 
-$user\_name \= "John";  
-$total\_amount \= 250;
+$user_name = "John";
+$total_amount = 250;
 
 * **Function**:
 
