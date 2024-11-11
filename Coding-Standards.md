@@ -39,3 +39,8 @@ Clear, descriptive naming conventions make code easier to read and maintain.
   function get_user_by_id($user_id) {
     // Code here...
   }
+
+- **File**:
+- `add-admin.php` 
+- `delete-category.php` 
+- `manage-orders.php`
