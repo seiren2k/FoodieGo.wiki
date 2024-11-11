@@ -1,45 +1,90 @@
-# PSR (PHP Standard Recommendations)
+1. Separation of Concerns in File Structure
 
-## Overview
-The **PHP Standard Recommendations (PSR)**, developed by the **PHP-FIG (Framework Interoperability Group)**, aim to standardize coding practices across PHP projects. They focus on maintaining consistency in code formatting, structure, and interoperability between libraries and frameworks.
+Each file is dedicated to a specific purpose or functionality, which helps keep the code modular and organized.
+Guidelines
 
-## Key PSR Standards
+    Single Responsibility: Each file should handle one type of functionality or action. This separation ensures that each file is focused and easy to understand.
+    Naming for Clarity: File names should clearly describe their purpose, using lowercase with hyphens to separate words.
 
-- **PSR-1**: Defines basic coding guidelines, including file structure and naming conventions.
-- **PSR-12**: Extends PSR-1 with more specific coding styles, such as 4-space indentation, visibility declarations (`public`, `private`, `protected`), and consistent formatting practices.
-- **PSR-4**: Autoloading standard that organizes classes based on namespaces and file paths, simplifying the inclusion of external files.
-- **PSR-3**: Provides a logger interface for standardized logging practices across different PHP libraries and frameworks.
+Examples
 
-## Advantages
+    add-admin.php handles adding an admin.
+    delete-category.php is dedicated to deleting a category.
+    manage-orders.php is used for managing orders.
 
-- **Consistency**: Promotes uniform code formatting and structure across the project, making the codebase easier to read and maintain.
-- **Interoperability**: Adhering to industry standards allows easier integration with third-party libraries and frameworks.
-- **Ease of Enforcement**: Tools like **PHP_CodeSniffer** automate the enforcement of PSR standards, ensuring the codebase remains consistent.
+2. Consistent Naming
 
-## Disadvantages
+Clear, descriptive naming conventions make code easier to read and maintain.
+Guidelines
 
-- **Limited Scope**: PSR focuses on code style and structure but does not address design or architectural considerations.
+    Variables: Use lowercase with underscores (snake_case) for variable names to indicate purpose clearly.
+    Functions: Use verbs in function names to describe the action they perform.
+    Files: Use lowercase letters with hyphens to separate words in file names.
 
----
+Examples
 
-# SOLID Principles
+    Variable:
 
-## Overview
-The **SOLID Principles** are object-oriented design guidelines that ensure code is modular, maintainable, and scalable. These principles promote good software design practices, making the code flexible and easier to extend over time.
+$user_name = "John";
+$total_amount = 250;
 
-## SOLID Principles
+Function:
 
-- **Single Responsibility Principle (SRP)**: Each class should have only one responsibility, making the code easier to update and maintain.
-- **Open/Closed Principle (OCP)**: Classes should be open for extension but closed for modification, allowing adding features without altering existing code.
-- **Liskov Substitution Principle (LSP)**: Subclasses should be interchangeable with their base classes without affecting the correctness of the program.
-- **Interface Segregation Principle (ISP)**: It is better to have smaller, specific interfaces than large, general-purpose ones, ensuring that classes depend only on the methods they use.
-- **Dependency Inversion Principle (DIP)**: High-level modules should depend on abstractions, not on concrete implementations, enhancing code flexibility and reducing coupling.
+    function get_user_by_id($user_id) {
+        // Code here...
+    }
 
-## Advantages
+    File:
+        add-user.php
+        delete-category.php
+        manage-orders.php
 
-- **Modular Design**: Ensures that each part of the system is loosely coupled, making the system easier to maintain and evolve.
-- **Extensibility**: New features can be added without modifying existing code, minimizing the risk of introducing bugs and ensuring smoother scaling.
+3. Basic Formatting
 
-## Disadvantages
+Consistent formatting makes the code easy to read and reduces errors.
+Guidelines
 
-- **Initial Complexity**: Following SOLID principles can add complexity, especially for small projects, and requires more upfront design effort.
+    Indentation: Use 4 spaces per level. Avoid tabs to maintain consistency.
+    Spacing: Add spaces around operators (=, +, ==) to improve readability.
+    Braces: Place opening braces { on the same line as the statement.
+
+Examples
+
+    Indentation:
+
+if ($is_active) {
+    echo "User is active";
+}
+
+Spacing:
+
+$a = 5;
+$b = 10;
+$sum = $a + $b;
+
+Braces:
+
+    function add_numbers($num1, $num2) {
+        return $num1 + $num2;
+    }
+
+4. Comments
+
+Comments clarify code without cluttering it. We use them to explain function purposes or complex sections only.
+Guidelines
+
+    Function Comments: Use comments to briefly explain the purpose of a function and its parameters.
+    Inline Comments: Use inline comments to explain non-obvious lines of code.
+
+Examples
+
+    Function Comment:
+
+// Calculate total price of items in cart
+function calculate_total_price($items) {
+    return array_sum($items);
+}
+
+Inline Comment:
+
+$discount = $price * 0.1;  // 10% discount calculation
