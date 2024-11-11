@@ -32,6 +32,7 @@ Clear, descriptive naming conventions make code easier to read and maintain.
 
 * **Variable**:
 
+  ```php
   $user_name = "John";
   $total_amount = 250;
 
