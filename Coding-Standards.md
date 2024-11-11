@@ -72,3 +72,23 @@ Consistent formatting makes the code easy to read and reduces errors.
   function add_numbers($num1, $num2) {
       return $num1 + $num2;
   }
+
+## 4. Comments
+
+Comments help clarify the code without cluttering it. We use them to explain function purposes or complex sections only.
+
+### Guidelines
+- **Function Comments**: Use comments to briefly explain the purpose of a function and its parameters.
+- **Inline Comments**: Use inline comments to explain non-obvious lines of code.
+
+### Examples
+- **Function Comment**:
+  ```php
+  // Calculate the total price of items in the cart
+  function calculate_total_price($items) {
+      return array_sum($items);
+  }
+
+- **Inline Comment**:
+  ```php
+  $discount = $price * 0.1;  // 10% discount calculation
