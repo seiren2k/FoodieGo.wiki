@@ -41,6 +41,6 @@ Clear, descriptive naming conventions make code easier to read and maintain.
   }
 
 - **File**:
-- `add-admin.php` 
-- `delete-category.php` 
-- `manage-orders.php`
+ - `add-admin.php` 
+ - `delete-category.php` 
+ - `manage-orders.php`
