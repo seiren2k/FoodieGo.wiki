@@ -38,4 +38,4 @@ Clear, descriptive naming conventions make code easier to read and maintain.
   ```php
   function get_user_by_id($user_id) {
     // Code here...
-}
+  }
