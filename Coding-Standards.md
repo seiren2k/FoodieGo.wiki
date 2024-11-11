@@ -1,5 +1,3 @@
-# Project Coding Standards
-
 These coding standards are based on practices already present in the project, helping us maintain consistency and readability without introducing new requirements.
 
 ---
