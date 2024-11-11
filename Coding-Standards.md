@@ -33,3 +33,9 @@ Clear, descriptive naming conventions make code easier to read and maintain.
   ```php
   $user_name = "John";
   $total_amount = 250;
+
+- **Function**:
+  ```php
+  function get_user_by_id($user_id) {
+    // Code here...
+}
