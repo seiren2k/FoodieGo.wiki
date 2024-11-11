@@ -1,4 +1,6 @@
-These coding standards are based on practices already present in the project, helping us maintain consistency and readability without introducing new requirements.
+## Overview
+
+Our Coding Standards are designed to ensure that our code remains consistent, readable, and easy to maintain. These standards focus on Separation of Concerns, Consistent Naming, Basic Formatting, and Comments.
 
 ---
 
