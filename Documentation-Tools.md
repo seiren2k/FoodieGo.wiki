@@ -24,4 +24,4 @@
 
 
 ## Decision for Choosing Documentation Tool
-We have decided to use Doxygen due to its simpler set up and native support for PHP, which makes it easier to extract comments from PHP source code and generate detailed API documentation without relying on additional plugins extension. In contrast, while Sphinx was originally designed for Python, although it supports many languages, PHP user may need to install and configure extra plugins for full functionality which can add complexity to the documentation process.
+We have decided to use Doxygen due to its simpler set up and native support for PHP, which makes it easier to extract comments from PHP source code and generate detailed API documentation without relying on additional plugins extension.
