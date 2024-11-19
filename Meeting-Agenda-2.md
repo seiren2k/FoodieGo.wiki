@@ -12,10 +12,10 @@ Date/Location: 19-11-2024 at 09:00 PM on Google Meet.
 
 \================
 
-* Architectural Design Pattern.  
-* Who will work on what features?  
-* GitHub utilization.  
-* Unit testing.
+* Determine the most suitable design pattern for the project.  
+* Allocate team members to specific features or tasks.  
+* Establish how GitHub will be used (branching strategy, pull requests, code reviews, etc.).  
+* Define the scope and standards for unit testing (tools, coverage goals, and responsibilities).
 
 **General Items**
 
