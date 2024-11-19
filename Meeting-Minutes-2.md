@@ -20,4 +20,4 @@ End Time: 10.00 PM.
 
 | Actions | Allocated Team Members | Deadlines |
 | :---: | :---: | :---: |
-| Action-1 | TS,MH,AA,PC,and FR | 30-11-2024 |
+| Action-1 | TS, MH, AA, PC, and FR | 30-11-2024 |
