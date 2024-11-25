@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 **Date/Location:** 19-11-2024, Google Meet.  
-**Attendees:** Tanvir Shikdar(TS), Mehedi Hassan(MH), Pahela Chakma(PC), Fariha Rahman(FR), and Asef Aqtab(AA).  
+**Attendees:** Tanvir Shikdar (TS), Mehedi Hassan (MH), Pahela Chakma (PC), Fariha Rahman (FR), and Asef Aqtab (AA).  
 
 **Start Time:** 09.00 PM.  
 **End Time:** 10.00 PM.
