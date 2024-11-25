@@ -1,4 +1,4 @@
-# Meeting Minutes 1
+# Meeting Minutes
 
 **Date/Location:** 05-10-2024, Google Meet.
 
