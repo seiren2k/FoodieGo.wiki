@@ -1,4 +1,4 @@
-# Meeting Agenda 1
+# Meeting Agenda
 
 **Date/Location:** 03-10-2024 at 09:00 PM on Google Meet.
 
