@@ -260,6 +260,24 @@ Regular backups of the database and transaction data are necessary to ensure tha
     - When the user clicks the logout button,
     - Then the system should log the user out, end the session, and redirect to the login page with confirmation that the logout was successful.
 
+- **Title:** Search Food  
+  - **Priority:** High  
+  - **Estimate:** 1 week  
+  - **User Story:** As a user, I want to search for food items so that I can quickly find what I'm looking for.  
+  - **Acceptance Criteria:**  
+    - Given that the user is searching for food items,  
+    - When the user enters a search query in the search bar,  
+    - Then the system should display a list of food items that match the search criteria.
+
+- **Title:** Food Menu  
+  - **Priority:** Medium  
+  - **Estimate:** 1 week  
+  - **User Story:** As a user, I want to view the complete food menu so that I can explore all available food items and make an informed choice.  
+  - **Acceptance Criteria:**  
+    - Given that the user is looking for food menu,  
+    - When the user navigates to the menu page,  
+    - Then the system should display a list of all available food items of that menu.
+
 ## 3.2 Non-Functional Requirements
 
 ### Performance Requirements:
